@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Cubitos</title>
+
+<style>
+body {
+    margin: 0;
+    overflow: hidden;
+    font-family: Arial;
+}
+
+#panel {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: rgba(0,0,0,0.7);
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+}
+</style>
+
+<script src="/js/three.min.js"></script>
+<script src="/apps/cubitos.js" defer></script>
+
+</head>
+
+<body>
+
+<div id="panel">
+    <div>
+        <label>Color cubos:</label>
+        <input type="color" id="cuboColor" value="#00ff00">
+    </div>
+
+    <div>
+        <label>Luz puntual:</label>
+        <input type="range" id="pointLight" min="0" max="2" step="0.1" value="1">
+    </div>
+
+    <div>
+        <button id="rotate">Rotar ON/OFF</button>
+    </div>
+</div>
+
+</body>
+</html>
